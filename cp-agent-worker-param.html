@@ -1,0 +1,647 @@
+
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" class="">
+  <head>
+    
+
+    
+  <script nonce="u5fL5bTQPixcTd+HwskOLw==">
+    (function (w, p) {
+      var f = function(a) {
+        return typeof a === 'function'
+          ? f.l.push([arguments]) && f
+          : function () {
+              return f.l.push([a, arguments]) && f;
+            };
+      };
+      f.h = w.location.href;
+      f.s = Date.now();
+      f.v = '0';
+      f.l = [];
+      var m = 'call,catch,on,once,set,then,track'.split(',');
+      for (var i = 0; i < 7; i++) {
+        f[m[i]] = f(m[i]);
+      }
+      w[p] = w[p] || f;
+    })(window, 'FundraiseUp');
+  </script>
+
+    
+  <script nonce="u5fL5bTQPixcTd+HwskOLw==">
+    (function (window) {
+      const isEnabled = !Boolean(window.FUN_CAMPAIGN_PAGE_GUARD_DISABLED);
+      const mode = window.FUN_CAMPAIGN_PAGE_GUARD_MODE || 'blocking';
+
+      if (!('serviceWorker' in window.navigator)) {
+        return;
+      }
+
+      if (!isEnabled) {
+        window.navigator.serviceWorker.getRegistrations().then(registrations => {
+          for (const registration of registrations) {
+            registration.unregister();
+          }
+        });
+
+        return;
+      }
+
+      window.navigator.serviceWorker.register('/page/guard');
+
+      window.navigator.serviceWorker.ready.then(registration => {
+        if (!registration.active) {
+            return;
+        }
+
+        registration.active.postMessage({
+          type: 'setup',
+          mode,
+        });
+
+        registration.active.postMessage({
+          type: 'pause-marketing-blocking',
+        });
+      });
+    })(window);
+  </script>
+
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://ucarecdn.com/0a221c12-d03b-4e8e-a502-fe0cac0bdcb2/-/preview/32x32/-/format/png/" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://ucarecdn.com/0a221c12-d03b-4e8e-a502-fe0cac0bdcb2/-/preview/16x16/-/format/png/" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/campaign-page/apple-touch-icon.png" />
+    <link rel="manifest" href="/campaign-page/site.webmanifest" />
+
+    <meta property="og:title" content="Feed a Family This Winter" />
+    <meta property="og:description" content="Your gift provides warm meals for families facing hunger this winter." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://anwlyueq.lvh.me/page/FUNVCBJFKTW" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:image" content="https://ucarecdn.com/7a2a472d-06d6-48fc-8c7d-37e313b717e0/-/resize/1248x/-/format/auto/" />
+
+    <meta property="og:site_name" content="Helping Hand US" />
+
+    <meta name="description" content="Your gift provides warm meals for families facing hunger this winter." />
+
+    <title>Feed a Family This Winter</title>
+
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NonprofitOrganization","@id":"#nonprofitOrganization","name":"Helping Hand US","url":"https://test-cases.funtesting.dev"},{"@type":"WebPage","name":"Feed a Family This Winter","description":"Your gift provides warm meals for families facing hunger this winter.","url":"https://anwlyueq.lvh.me/page/FUNVCBJFKTW"},{"@type":"DonateAction","recipient":{"@id":"#nonprofitOrganization"},"target":{"@type":"EntryPoint","urlTemplate":"https://anwlyueq.lvh.me/page/FUNVCBJFKTW"}}]}</script>
+    <link rel="stylesheet" href="https://static.localtest.me/campaignPages.157fb017e10449be.css" />
+
+    <style id="skeletonStyles">
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      * {
+        min-width: 0;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      .fun-skeleton-wrapper {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: white;
+        overflow: hidden;
+        z-index: 2147483647;
+        cursor: wait;
+        transition: opacity 0.3s;
+      }
+
+      .fun-skeleton-layout {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        width: 100%;
+        max-width: 1400px; /* 624px + 104px + 104px + 360px + 104px + 104px */
+        height: 100%;
+        margin: 0 auto;
+      }
+
+      @media (min-width: 960px) {
+        /* lg-breakpoint */
+        .fun-skeleton-layout {
+          height: auto;
+          flex-direction: row;
+        }
+      }
+
+      .fun-skeleton-campaign {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        padding: 0 20px;
+      }
+
+      @media (min-width: 960px) {
+        .fun-skeleton-campaign {
+          display: block;
+          width: 59.5%;
+          padding: 0 40px;
+          background: linear-gradient(
+            270deg,
+            #eeeff3 0%,
+            #f3f4f6 0.11%,
+            #f9f9fa 0.39%,
+            #fafafb 0.79%,
+            #fdfdfd 3.02%,
+            #ffffff 17.19%,
+            #ffffff 88.72%
+          );
+          opacity: 0;
+          translate: -20px 0 0;
+          animation: 0.3s ease-out 0.1s forwards;
+          animation-name: slide-to-right;
+        }
+
+        [dir='rtl'] .fun-skeleton-campaign {
+          background: linear-gradient(
+            90deg,
+            #eeeff3 0%,
+            #f3f4f6 0.11%,
+            #f9f9fa 0.39%,
+            #fafafb 0.79%,
+            #fdfdfd 3.02%,
+            #ffffff 17.19%,
+            #ffffff 88.72%
+          );
+          translate: 20px 0 0;
+          animation-name: slide-to-left;
+        }
+      }
+
+      .fun-skeleton-campaign-container {
+        position: relative;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 512px;
+        margin: 0 auto;
+      }
+
+      @media (min-width: 960px) {
+        .fun-skeleton-campaign-container {
+          max-width: 624px;
+        }
+      }
+
+      .fun-skeleton-campaign-mobile {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      @media (min-width: 960px) {
+        .fun-skeleton-campaign-mobile {
+          display: none;
+        }
+      }
+
+      .fun-skeleton-campaign-desktop {
+        display: none;
+      }
+
+      @media (min-width: 960px) {
+        .fun-skeleton-campaign-desktop {
+          display: block;
+        }
+      }
+
+      .fun-skeleton-flow {
+        display: none;
+      }
+
+      @media (min-width: 960px) {
+        .fun-skeleton-flow {
+          display: block;
+          width: 40.5%;
+          min-width: 424px; /* 360px + 32px + 32px */
+          padding: 0 32px;
+          opacity: 0;
+          translate: 20px 0 0;
+          animation: 0.3s ease-out 0.1s forwards;
+          animation-name: slide-to-left;
+        }
+
+        [dir='rtl'] .fun-skeleton-flow {
+          translate: -20px 0 0;
+          animation-name: slide-to-right;
+        }
+
+        .fun-skeleton-flow-container {
+          position: relative;
+          width: 100%;
+          max-width: 360px;
+          margin: 0 auto;
+        }
+      }
+
+      @keyframes slide-to-left {
+        0% {
+          opacity: 0;
+          translate: 20px 0 0;
+        }
+        100% {
+          opacity: 1;
+          translate: 0 0 0;
+        }
+      }
+
+      @keyframes slide-to-right {
+        0% {
+          opacity: 0;
+          translate: -20px 0 0;
+        }
+        100% {
+          opacity: 1;
+          translate: 0 0 0;
+        }
+      }
+
+      .fun-skeleton-flow-header-top {
+        height: 40px;
+      }
+
+      @media (min-height: 768px) {
+        .fun-skeleton-flow-header-top {
+          height: 128px;
+        }
+      }
+
+      .fun-skeleton {
+        width: 100%;
+        background: #f3f4fa; /* gray-10 */
+        border-radius: 8px;
+      }
+
+      .fun-skeleton-gradient {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0) 35%,
+          rgb(255, 255, 255) 50%,
+          rgba(255, 255, 255, 0) 65%
+        );
+        background-size: 300% 100%;
+        animation: 0.75s linear infinite;
+        animation-name: loading-mobile;
+      }
+
+      [dir='rtl'] .fun-skeleton-gradient {
+        animation-name: loading-mobile-rtl;
+      }
+
+      @media (min-width: 960px) {
+        .fun-skeleton-gradient-campaign {
+          animation: 1.25s linear 0.3s infinite;
+          animation-name: loading-desktop;
+        }
+
+        [dir='rtl'] .fun-skeleton-gradient-campaign {
+          animation-name: loading-desktop-rtl;
+        }
+
+        .fun-skeleton-gradient-flow {
+          animation: 1.25s linear 0.7s infinite;
+          animation-name: loading-desktop;
+        }
+
+        [dir='rtl'] .fun-skeleton-gradient-flow {
+          animation-name: loading-desktop-rtl;
+        }
+      }
+
+      @keyframes loading-mobile {
+        0% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0 50%;
+        }
+      }
+
+      @keyframes loading-desktop {
+        0% {
+          background-position: 100% 50%;
+        }
+        50% {
+          background-position: 0 50%;
+        }
+        100% {
+          background-position: 0 50%;
+        }
+      }
+
+      @keyframes loading-mobile-rtl {
+        0% {
+          background-position: 0 50%;
+        }
+        100% {
+          background-position: 100% 50%;
+        }
+      }
+
+      @keyframes loading-desktop-rtl {
+        0% {
+          background-position: 0 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 100% 50%;
+        }
+      }
+
+      .fun-d-flex {
+        display: flex;
+      }
+
+      .fun-items-center {
+        align-items: center;
+      }
+
+      .fun-justify-between {
+        justify-content: space-between;
+      }
+
+      .fun-shrink-0 {
+        flex-shrink: 0;
+      }
+
+      .fun-ms-2 {
+        margin-inline-start: 8px;
+      }
+
+      .fun-ms-3 {
+        margin-inline-start: 12px;
+      }
+
+      .fun-mt-auto {
+        margin-top: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="skeleton" class="fun-skeleton-wrapper">
+      <div class="fun-skeleton-layout">
+        <div class="fun-skeleton-campaign">
+          <div class="fun-skeleton-campaign-container">
+            <div class="fun-skeleton-gradient fun-skeleton-gradient-campaign"></div>
+
+            <div class="fun-skeleton-campaign-desktop">
+              <div style="height: 28px"></div>
+              <div class="fun-d-flex fun-items-center fun-justify-between">
+                <div class="fun-skeleton" style="width: 160px; height: 56px"></div>
+                <div class="fun-skeleton" style="width: 120px; height: 40px"></div>
+              </div>
+
+              <div style="height: 32px"></div>
+              <div class="fun-skeleton" style="max-width: 504px; height: 54px"></div>
+
+              <div style="height: 40px"></div>
+              <div class="fun-skeleton" style="height: 8px"></div>
+
+              <div style="height: 8px"></div>
+              <div class="fun-skeleton fun-shrink-0" style="width: 239px; height: 25px"></div>
+
+              <div style="height: 28px"></div>
+              <div class="fun-skeleton" style="height: 351px"></div>
+
+              <div style="height: 24px"></div>
+              <div class="fun-skeleton" style="height: 32px"></div>
+
+              <div style="height: 10px"></div>
+              <div class="fun-skeleton" style="height: 32px"></div>
+
+              <div style="height: 10px"></div>
+              <div class="fun-skeleton" style="height: 32px"></div>
+
+              <div style="height: 10px"></div>
+              <div class="fun-skeleton" style="height: 32px"></div>
+
+              <div style="height: 10px"></div>
+              <div class="fun-skeleton" style="width: 416px; height: 32px"></div>
+
+              <div style="height: 44px"></div>
+              <div class="fun-skeleton" style="max-width: 160px; height: 28px"></div>
+
+              <div style="height: 20px"></div>
+              <div class="fun-skeleton" style="height: 104px"></div>
+
+              <div style="height: 16px"></div>
+              <div class="fun-skeleton" style="height: 104px"></div>
+
+              <div style="height: 16px"></div>
+              <div class="fun-skeleton" style="height: 104px"></div>
+
+              <div style="height: 16px"></div>
+              <div class="fun-skeleton" style="height: 104px"></div>
+
+              <div style="height: 16px"></div>
+              <div class="fun-skeleton" style="height: 104px"></div>
+
+              <div style="height: 16px"></div>
+              <div class="fun-skeleton" style="height: 104px"></div>
+
+              <div style="height: 100px"></div>
+            </div>
+
+            <div class="fun-skeleton-campaign-mobile">
+              <div style="height: 24px"></div>
+              <div class="fun-d-flex fun-items-center fun-justify-between">
+                <div class="fun-skeleton fun-shrink-0" style="width: 120px; height: 44px"></div>
+                <div class="fun-skeleton fun-shrink-0" style="width: 140px; height: 44px"></div>
+              </div>
+
+              <div style="height: 32px"></div>
+              <div class="fun-skeleton" style="height: 36px"></div>
+
+              <div style="height: 32px"></div>
+              <div class="fun-skeleton" style="height: 8px"></div>
+
+              <div style="height: 4px"></div>
+              <div class="fun-d-flex fun-items-center fun-justify-between">
+                <div class="fun-skeleton fun-shrink-0" style="width: 80px; height: 32px"></div>
+                <div class="fun-skeleton fun-shrink-0" style="width: 80px; height: 32px"></div>
+              </div>
+
+              <div style="height: 32px"></div>
+              <div class="fun-skeleton" style="height: 200px"></div>
+              <div style="height: 32px"></div>
+
+              <div class="fun-skeleton fun-mt-auto" style="height: 48px"></div>
+              <div style="height: 20px"></div>
+            </div>
+          </div>
+        </div>
+        <div class="fun-skeleton-flow">
+          <div class="fun-skeleton-flow-container">
+            <div class="fun-skeleton-gradient fun-skeleton-gradient-flow"></div>
+
+            <div class="fun-skeleton-flow-header-top"></div>
+            <div class="fun-skeleton" style="max-width: 165px; height: 32px"></div>
+
+            <div style="height: 28px"></div>
+            <div class="fun-d-flex fun-items-center fun-justify-between">
+              <div class="fun-skeleton fun-shrink-0" style="width: 172px; height: 40px"></div>
+              <div class="fun-skeleton fun-shrink-0" style="width: 172px; height: 40px"></div>
+            </div>
+
+            <div style="height: 20px"></div>
+            <div class="fun-d-flex fun-items-center fun-justify-between">
+              <div class="fun-skeleton fun-shrink-0" style="width: 110px; height: 40px"></div>
+              <div class="fun-skeleton fun-shrink-0" style="width: 110px; height: 40px"></div>
+              <div class="fun-skeleton fun-shrink-0" style="width: 110px; height: 40px"></div>
+            </div>
+
+            <div style="height: 12px"></div>
+            <div class="fun-d-flex fun-items-center fun-justify-between">
+              <div class="fun-skeleton fun-shrink-0" style="width: 110px; height: 40px"></div>
+              <div class="fun-skeleton fun-shrink-0" style="width: 110px; height: 40px"></div>
+              <div class="fun-skeleton fun-shrink-0" style="width: 110px; height: 40px"></div>
+            </div>
+
+            <div style="height: 12px"></div>
+            <div class="fun-skeleton" style="height: 52px"></div>
+
+            <div style="height: 28px"></div>
+            <div class="fun-skeleton" style="width: 188px; height: 24px"></div>
+
+            <div style="height: 28px"></div>
+            <div class="fun-skeleton" style="width: 287px; height: 24px"></div>
+
+            <div style="height: 12px"></div>
+            <div class="fun-skeleton" style="width: 101px; height: 24px"></div>
+
+            <div style="height: 28px"></div>
+            <div class="fun-skeleton" style="height: 48px"></div>
+
+            <div style="height: 40px"></div>
+            <div class="fun-skeleton fun-shrink-0" style="width: 90px; height: 20px"></div>
+
+            <div style="height: 24px"></div>
+            <div style="height: 1px; background: #e7e8ed"></div> <!-- $gray-15 -->
+
+            <div style="height: 16px"></div>
+            <div class="fun-d-flex fun-items-center">
+              <div class="fun-skeleton fun-shrink-0" style="width: 150px; height: 18px"></div>
+              <div class="fun-skeleton fun-shrink-0 fun-ms-3" style="width: 150px; height: 18px"></div>
+            </div>
+
+            <div style="height: 8px"></div>
+            <div class="fun-skeleton fun-shrink-0" style="width: 230px; height: 18px"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    <div id="root" class="app">
+    <section class="fun-agent-summary" aria-label="Donation options" style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">
+      <h2>Donate to Helping Hand US: Feed a Family This Winter</h2>
+      <p>Your gift provides warm meals for families facing hunger this winter.</p>
+      <section>
+        <h3>One-time donation (selected by default)</h3>
+        <p>Suggested amounts in USD: $25, $50, $100, $250, $500, $1,000. Default amount: $60. Minimum: $5.</p>
+        <ul>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=25&amp;currency=USD&amp;recurring=once&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $25 once</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=50&amp;currency=USD&amp;recurring=once&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $50 once</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=100&amp;currency=USD&amp;recurring=once&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $100 once</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=250&amp;currency=USD&amp;recurring=once&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $250 once</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=500&amp;currency=USD&amp;recurring=once&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $500 once</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=1000&amp;currency=USD&amp;recurring=once&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $1,000 once</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Monthly donation</h3>
+        <p>Suggested amounts in USD: $5, $10, $30, $50, $100, $200. Default amount: $25. Minimum: $5.</p>
+        <ul>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=5&amp;currency=USD&amp;recurring=monthly&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $5 monthly</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=10&amp;currency=USD&amp;recurring=monthly&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $10 monthly</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=30&amp;currency=USD&amp;recurring=monthly&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $30 monthly</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=50&amp;currency=USD&amp;recurring=monthly&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $50 monthly</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=100&amp;currency=USD&amp;recurring=monthly&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $100 monthly</a></li>
+          <li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=200&amp;currency=USD&amp;recurring=monthly&amp;utm_content=fun_agent_block&amp;fun_src=agent_block">Donate $200 monthly</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Payment methods</h3>
+        <ul>
+          <li>Credit Card</li>
+          <li>Apple Pay</li>
+          <li>Google Pay</li>
+        </ul>
+        <p>Available payment methods may vary by currency and device.</p>
+      </section>
+      <p>Default currency: USD, other currencies are available in the form. Any custom amount from the minimum can be entered in the form.</p>
+    </section>
+    </div>
+    <script id="serverData" type="text/json">eyJjdXJyZW5jeVJhdGVzIjp7ImlkIjoiNmIwNjMzMTBiYjE1YTA1ODNjZGZkNWNhIiwicmF0ZXMiOnsiU0hQIjowLjc2NzMxMiwiRVVSIjowLjkxMjI2LCJBRUQiOjMuNjcyNTA1LCJBRk4iOjY0Ljk5OTcwMiwiWENEIjoyLjcwMjU1LCJBTEwiOjgxLjg1NDY0MiwiQU1EIjozNjAuNDY5OTg2LCJBT0EiOjkxNy4wMDAyNDQsIkFSUyI6MTU5Mi41MDYxOTksIlVTRCI6MSwiQVVEIjoxLjUwMjkyMywiQU5HIjoxLjc5MDQwMywiWENHIjoxLjgwMTgyMiwiQVdHIjoxLjgwMjUsIkFaTiI6MS42NjkyMTUsIkJBTSI6MS43ODQ3NSwiQkJEIjoyLjAxMzY0MywiSU5SIjo5Mi43OTg0NSwiUEtSIjoyNzYuMzA1MDI2LCJCRFQiOjEyNC43MTg4MTksIlhPRiI6NTk4LjQwMzYwMSwiQkdOIjoxLjc3MzQ3LCJCSEQiOjAuMzc3MDUsIkJJRiI6MzAwNSwiQk1EIjoxLCJNWVIiOjQuMTEwNzk5LCJCTkQiOjEuMjg5NzgxLCJCT0IiOjExLjc3MTczOCwiQlJMIjo1LjkwNTQ5OCwiQlNEIjowLjk5OTc3NiwiQlROIjo5Mi44Mzg5MjUsIk5PSyI6OS43OTQ4OCwiWkFSIjoxNy41NDg0OTUsIkJXUCI6MTQuMjczOTE2LCJCWU4iOjIuOTk1NDA1LCJCWkQiOjIuMDEwNjY3LCJDQUQiOjEuNDI2NTEsIkNERiI6MjI4MC4wMDAyNjQsIlhBRiI6NTk4LjQwMzYwMSwiQ0hGIjowLjgzNTc3NSwiTlpEIjoxLjgyNDg2NSwiQ0xQIjoxMDMzLjEwMzExMiwiQ05ZIjo2LjY2NDQ5NiwiQ09QIjozNjIxLjcyLCJDUkMiOjQ0NC42Nzk2NzYsIkNWRSI6MTAwLjk1MDQxOSwiQ1pLIjoyMi4yNzAxNzcsIkRKRiI6MTc3LjcyMDI1NywiREtLIjo2LjgxODYwMiwiRE9QIjo1Ny4wODUwMDcsIkRaRCI6MTM3LjIxMjA5MiwiRUdQIjo1NC4yMTcwMjYsIk1BRCI6OS45OTc0OSwiRVRCIjoxNjQuMDg5NTM4LCJGSkQiOjIuMjk1MjUsIkZLUCI6MC43Njc5MDcsIkpQWSI6MTU5LjI1NzQ5OSwiR0JQIjowLjc2MjUzNSwiR0VMIjoyLjYwNTA0MywiR0hTIjoxMS43NzQ5NzksIkdJUCI6MC43Njc5MDcsIkdNRCI6NzQuMDAwNDY5LCJHTkYiOjg4NzQuOTk5OTk0LCJHVFEiOjcuNjQwNzE0LCJHWUQiOjIwOS4xMTUyNTcsIkhLRCI6Ny44NDI3NTUsIkhOTCI6MjYuODc2MTg2LCJIUksiOjYuODMxOTY1LCJIVEciOjEzMS4xNDMyMDMsIkhVRiI6MzM3LjE5MjQ5OSwiSURSIjoxODIzMC4yNSwiSUxTIjozLjM0OTM0NSwiSVNLIjoxMjUuMTcwMDc2LCJKTUQiOjE1OC41MTc2NjcsIkpPRCI6MC43MDkwMTQsIktFUyI6MTMwLjAxOTgzOCwiS0dTIjo4Ny40NDQyMDIsIktIUiI6NDA3Ni4wMDAxNjUsIktNRiI6NDQ5LjAwMDQ2LCJLUlciOjEzNDUuMTk1MDIyLCJLV0QiOjAuMzExOTQsIktZRCI6MC44MzMxNjIsIktaVCI6NDU5Ljk0MTUwNiwiTEFLIjoyMjU2Mi41MDIxNTMsIkxCUCI6ODk1NTAuMDAwMDA2LCJMS1IiOjMzMi40NjY0MTgsIkxSRCI6MTY0LjQ5NjkwNywiTFNMIjoxNy41NDA3OTEsIk1ETCI6MTguNDM1MDg5LCJNR0EiOjQ1MjEuNTgzNjA0LCJNS0QiOjU2LjE1MTYzNSwiTU1LIjoyMDk5LjY2MDE1MSwiTU5UIjozNjAxLjI1MTU1LCJNT1AiOjguMDc0Njk4LCJNVVIiOjQ3LjA3OTczNCwiTVZSIjoxNS40MDk4ODgsIk1XSyI6MTczMy41MjQzNTUsIk1YTiI6MTkuNDI3OTIsIk1aTiI6NjMuOTA1MDI0LCJOQUQiOjE3LjU0MDc5MSwiWFBGIjoxMDguODMxMjQ2LCJOR04iOjEzNTUuNTQwMDA0LCJOSU8iOjM2Ljc5NDE5NiwiU0VLIjoxMC4yNDMwNCwiTlBSIjoxNDguNTQzMTQsIk9NUiI6MC4zODQ1MTUsIlBBQiI6MC45OTk3NjcsIlBFTiI6My40NTU5NjMsIlBHSyI6NC41MDQzMDcsIlBIUCI6NjMuNzMzNTA0LCJQTE4iOjQuMDY5Nzk5LCJQWUciOjY0MjAuNjQ1MzUsIlFBUiI6My42NDQ4NzUsIlJPTiI6NC44NzM0MDIsIlJTRCI6MTA3LjMyOTQ2MiwiUlVCIjo4Mi4wNDk2MzUsIlJXRiI6MTQ3Ny4zMzQ0MjgsIlNBUiI6My43NDg4MzUsIlNCRCI6OC4xNzA0OCwiU0NSIjoxMy45MjA0OTMsIlNHRCI6MS4yODkxNzUsIlNMTCI6MjA5NjkuNTAzNjY0LCJTTEUiOjIyLjk5OTU5MywiU09TIjo1NzEuMzM3MzE4LCJTUkQiOjM3LjMxMzk2MiwiU1REIjoyMDY5Ny45ODEwMDgsIlNWQyI6OC43NDc2NjcsIlNaTCI6MTcuNTM3OTg0LCJUSEIiOjMzLjkxOTUwNCwiVEpTIjo5LjIwNzUxNCwiVE5EIjozLjA0MzE0NSwiVE9QIjoyLjQwNzc2LCJUUlkiOjUwLjY3MzAxMiwiVFREIjo2Ljc3ODMsIlRXRCI6MzIuOTM2ODAxLCJUWlMiOjI2NzAuMDE4MDM2LCJVQUgiOjQ1LjM1ODk5NCwiVVlVIjo0MC41MTY4NjQsIlVaUyI6MTE5OTQuNDUxNzQ1LCJWTkQiOjI1Nzg1LCJWVVYiOjEyMS41MDkxMDEsIldTVCI6Mi44MjMyNjcsIllFUiI6MjM2LjU0OTg1MiwiWk1XIjoyMC42NTk4NTYsIlhBVSI6MC4wMDAyODEzNzc0NTUsIlhBRyI6MC4wMjQzNTl9fSwibG9jYWxlQ29kZSI6ImVuLVVTIiwiYWNjb3VudCI6eyJhcGlVcmwiOiJodHRwczovL2FwaS5sb2NhbHRlc3QubWUiLCJzdGF0aWNVcmwiOiJodHRwczovL3N0YXRpYy5sb2NhbHRlc3QubWUiLCJzdHJpcGVQdWJsaWNLZXkiOnsidGVzdCI6InBrX3Rlc3RfNTFNRkdJR0lTT1N0T2FZZExTb24zTHE4c0huZUludlRyR0VwdE1hUHA2Zm9HZVE2RWxYT3VlV2ZjZFVhMjEySzFRaEYyMkFXenhheXgzWVhMNnAzVGVXV3MwMExpS1E0M0J5IiwibGl2ZSI6InBrX3Rlc3RfNTFNRkdJR0lTT1N0T2FZZExTb24zTHE4c0huZUludlRyR0VwdE1hUHA2Zm9HZVE2RWxYT3VlV2ZjZFVhMjEySzFRaEYyMkFXenhheXgzWVhMNnAzVGVXV3MwMExpS1E0M0J5In0sInBheXBhbENsaWVudElkIjoiQVZOOERONElhY2lLV2tuWW9DZjhRczhxaUpxcm5OTmZzZTJjVnlOcERScTJUWC1sVnZ2VU84VE1DNHFFeUFJM0k0dmlMcmpTQmNoRkpsdTQiLCJnb29nbGVQYXlJbmZvIjp7InN0cmlwZUFQSVZlcnNpb24iOiIyMDIzLTEwLTE2IiwiYWxsb3dlZENhcmROZXR3b3JrcyI6WyJBTUVYIiwiRElTQ09WRVIiLCJKQ0IiLCJNQVNURVJDQVJEIiwiVklTQSJdLCJhbGxvd2VkQXV0aE1ldGhvZHMiOlsiUEFOX09OTFkiLCJDUllQVE9HUkFNXzNEUyJdLCJtZXJjaGFudElkIjoiQkNSMkRONlQ3T0k3VDZJSCJ9LCJlbnYiOiJkZXZlbG9wbWVudCIsInNlbnRyeVVyaSI6IiIsInVwbG9hZGNhcmVLZXkiOiJkOTRiNGZmZGViOTgzYmMxM2VhOSIsIm1haW5Eb21haW4iOiJsb2NhbHRlc3QubWUiLCJpbnRlZ3JhdGlvbnMiOnsiZHRkIjp0cnVlfSwidHVybnN0aWxlU2l0ZUtleSI6IjF4MDAwMDAwMDAwMDAwMDAwMDAwMDBCQiIsInR1cm5zdGlsZU1hbmFnZWRTaXRlS2V5IjoiMXgwMDAwMDAwMDAwMDAwMDAwMDAwMEFBIiwiZXhwZXJpbWVudHMiOltdLCJpc0Z1bmRyYWlzZXVwVmlzaXRvciI6ZmFsc2UsImFiVGVzdE1vZGUiOmZhbHNlLCJpc0RlbW8iOmZhbHNlLCJleHBlcmltZW50RW5yb2xsbWVudCI6eyJhdXRvIjoiaW5jbHVkZWQiLCJtYW51YWwiOiJhdXRvIn0sInRvb2xraXRzIjp7IndlYk1jcCI6dHJ1ZX19LCJmdW5kcmFpc2luZ1BhZ2UiOm51bGwsImVsZW1lbnQiOnt9LCJjYW1wYWlnbiI6eyJrZXkiOiJGVU5WQ0JKRktUVyIsImNvbXBhbnkiOiJBTldMWVVFUSIsImN1c3RvbUhhc2giOm51bGwsIm5hbWUiOiJNeSBhd2Vzb21lIGNhbXBhaWduICMxIiwiY29uZmlnIjp7InRyZW5kIjp7Im9uY2UiOjAsImRhaWx5IjowLCJ3ZWVrbHkiOjAsImJpd2Vla2x5IjowLCJldmVyeTR3ZWVrcyI6MCwibW9udGhseSI6MCwiYmltb250aGx5IjowLCJxdWFydGVybHkiOjAsInNlbWlhbm51YWwiOjAsImFubnVhbCI6MH0sImV4cGVyaW1lbnRzU2V0dGluZ3MiOnsiZGVza3RvcCI6eyJoYXNEZWZhdWx0Ijp0cnVlLCJhc2NTb3J0IjpmYWxzZX0sIm1vYmlsZSI6eyJoYXNEZWZhdWx0Ijp0cnVlLCJhc2NTb3J0Ijp0cnVlfX0sImZyZXF1ZW5jaWVzIjp7Im9uY2UiOnsiZGVmYXVsdCI6dHJ1ZSwiZGVmYXVsdEFtb3VudCI6NjAwMCwiYW1vdW50T3B0aW9ucyI6WzEwMDAwMCw1MDAwMCwyNTAwMCwxMDAwMCw1MDAwLDI1MDBdLCJtaW5BbW91bnQiOjUwMCwiZW5hYmxlZCI6dHJ1ZSwiaGludHNFbmFibGVkIjpmYWxzZSwiaGFzRW5kRGF0ZSI6ZmFsc2UsImVuZERhdGUiOm51bGwsImhhc1N0YXJ0RGF0ZSI6ZmFsc2UsInN0YXJ0RGF0ZSI6bnVsbCwic3VnZ2VzdGVkQW1vdW50SGludHMiOltdfSwiZGFpbHkiOnsiZGVmYXVsdCI6ZmFsc2UsImRlZmF1bHRBbW91bnQiOjI1MDAsImFtb3VudE9wdGlvbnMiOlsyMDAwMCwxMDAwMCw1MDAwLDMwMDAsMTAwMCw1MDBdLCJtaW5BbW91bnQiOjUwMCwiZW5hYmxlZCI6ZmFsc2UsImhpbnRzRW5hYmxlZCI6ZmFsc2UsImhhc0VuZERhdGUiOmZhbHNlLCJlbmREYXRlIjpudWxsLCJoYXNTdGFydERhdGUiOmZhbHNlLCJzdGFydERhdGUiOm51bGwsInN1Z2dlc3RlZEFtb3VudEhpbnRzIjpbXX0sIndlZWtseSI6eyJkZWZhdWx0IjpmYWxzZSwiZGVmYXVsdEFtb3VudCI6MjUwMCwiYW1vdW50T3B0aW9ucyI6WzIwMDAwLDEwMDAwLDUwMDAsMzAwMCwxMDAwLDUwMF0sIm1pbkFtb3VudCI6NTAwLCJlbmFibGVkIjpmYWxzZSwiaGludHNFbmFibGVkIjpmYWxzZSwiaGFzRW5kRGF0ZSI6ZmFsc2UsImVuZERhdGUiOm51bGwsImhhc1N0YXJ0RGF0ZSI6ZmFsc2UsInN0YXJ0RGF0ZSI6bnVsbCwic3VnZ2VzdGVkQW1vdW50SGludHMiOltdfSwiYml3ZWVrbHkiOnsiZGVmYXVsdCI6ZmFsc2UsImRlZmF1bHRBbW91bnQiOjI1MDAsImFtb3VudE9wdGlvbnMiOlsyMDAwMCwxMDAwMCw1MDAwLDMwMDAsMTAwMCw1MDBdLCJtaW5BbW91bnQiOjUwMCwiZW5hYmxlZCI6ZmFsc2UsImhpbnRzRW5hYmxlZCI6ZmFsc2UsImhhc0VuZERhdGUiOmZhbHNlLCJlbmREYXRlIjpudWxsLCJoYXNTdGFydERhdGUiOmZhbHNlLCJzdGFydERhdGUiOm51bGwsInN1Z2dlc3RlZEFtb3VudEhpbnRzIjpbXX0sImV2ZXJ5NHdlZWtzIjp7ImRlZmF1bHQiOmZhbHNlLCJkZWZhdWx0QW1vdW50IjoyNTAwLCJhbW91bnRPcHRpb25zIjpbMjAwMDAsMTAwMDAsNTAwMCwzMDAwLDEwMDAsNTAwXSwibWluQW1vdW50Ijo1MDAsImVuYWJsZWQiOmZhbHNlLCJoaW50c0VuYWJsZWQiOmZhbHNlLCJoYXNFbmREYXRlIjpmYWxzZSwiZW5kRGF0ZSI6bnVsbCwiaGFzU3RhcnREYXRlIjpmYWxzZSwic3RhcnREYXRlIjpudWxsLCJzdWdnZXN0ZWRBbW91bnRIaW50cyI6W119LCJtb250aGx5Ijp7ImRlZmF1bHQiOmZhbHNlLCJkZWZhdWx0QW1vdW50IjoyNTAwLCJhbW91bnRPcHRpb25zIjpbMjAwMDAsMTAwMDAsNTAwMCwzMDAwLDEwMDAsNTAwXSwibWluQW1vdW50Ijo1MDAsImVuYWJsZWQiOnRydWUsImhpbnRzRW5hYmxlZCI6ZmFsc2UsImhhc0VuZERhdGUiOmZhbHNlLCJlbmREYXRlIjpudWxsLCJoYXNTdGFydERhdGUiOmZhbHNlLCJzdGFydERhdGUiOm51bGwsInN1Z2dlc3RlZEFtb3VudEhpbnRzIjpbXX0sImJpbW9udGhseSI6eyJkZWZhdWx0IjpmYWxzZSwiZGVmYXVsdEFtb3VudCI6MjUwMCwiYW1vdW50T3B0aW9ucyI6WzIwMDAwLDEwMDAwLDUwMDAsMzAwMCwxMDAwLDUwMF0sIm1pbkFtb3VudCI6NTAwLCJlbmFibGVkIjpmYWxzZSwiaGludHNFbmFibGVkIjpmYWxzZSwiaGFzRW5kRGF0ZSI6ZmFsc2UsImVuZERhdGUiOm51bGwsImhhc1N0YXJ0RGF0ZSI6ZmFsc2UsInN0YXJ0RGF0ZSI6bnVsbCwic3VnZ2VzdGVkQW1vdW50SGludHMiOltdfSwicXVhcnRlcmx5Ijp7ImRlZmF1bHQiOmZhbHNlLCJkZWZhdWx0QW1vdW50IjoyNTAwLCJhbW91bnRPcHRpb25zIjpbMjAwMDAsMTAwMDAsNTAwMCwzMDAwLDEwMDAsNTAwXSwibWluQW1vdW50Ijo1MDAsImVuYWJsZWQiOmZhbHNlLCJoaW50c0VuYWJsZWQiOmZhbHNlLCJoYXNFbmREYXRlIjpmYWxzZSwiZW5kRGF0ZSI6bnVsbCwiaGFzU3RhcnREYXRlIjpmYWxzZSwic3RhcnREYXRlIjpudWxsLCJzdWdnZXN0ZWRBbW91bnRIaW50cyI6W119LCJzZW1pYW5udWFsIjp7ImRlZmF1bHQiOmZhbHNlLCJkZWZhdWx0QW1vdW50IjoyNTAwLCJhbW91bnRPcHRpb25zIjpbMjAwMDAsMTAwMDAsNTAwMCwzMDAwLDEwMDAsNTAwXSwibWluQW1vdW50Ijo1MDAsImVuYWJsZWQiOmZhbHNlLCJoaW50c0VuYWJsZWQiOmZhbHNlLCJoYXNFbmREYXRlIjpmYWxzZSwiZW5kRGF0ZSI6bnVsbCwiaGFzU3RhcnREYXRlIjpmYWxzZSwic3RhcnREYXRlIjpudWxsLCJzdWdnZXN0ZWRBbW91bnRIaW50cyI6W119LCJhbm51YWwiOnsiZGVmYXVsdCI6ZmFsc2UsImRlZmF1bHRBbW91bnQiOjI1MDAsImFtb3VudE9wdGlvbnMiOlsyMDAwMCwxMDAwMCw1MDAwLDMwMDAsMTAwMCw1MDBdLCJtaW5BbW91bnQiOjUwMCwiZW5hYmxlZCI6ZmFsc2UsImhpbnRzRW5hYmxlZCI6ZmFsc2UsImhhc0VuZERhdGUiOmZhbHNlLCJlbmREYXRlIjpudWxsLCJoYXNTdGFydERhdGUiOmZhbHNlLCJzdGFydERhdGUiOm51bGwsInN1Z2dlc3RlZEFtb3VudEhpbnRzIjpbXX19LCJhaSI6eyJmcmVxdWVuY2llcyI6eyJlbmFibGVkIjp0cnVlfX0sImRlZmF1bHRHb2FscyI6W3sia2V5IjoiRTVBRVYyWjYiLCJyZXBlYXQiOiJhbGwiLCJkZWZhdWx0IjoiYWxsIiwibG9jYWxpemF0aW9uIjoiR2VuZXJhbCBkZXNpZ25hdGlvbiIsImZyZXF1ZW5jeSI6bnVsbCwid2lkZ2V0R29hbEdyb3VwS2V5IjpudWxsfV0sImdvYWxzQ291bnQiOnsib25jZSI6MSwicmVwZWF0IjoxfSwicXVlc3Rpb25zIjpbXSwiZGlzcGxheUdvYWwiOiJhc3NpZ24iLCJpbmNsdWRlRmVlcyI6InNtYXJ0Q292ZXJpbmciLCJhc2siOnsic2hvdyI6dHJ1ZSwidGl0bGUiOiJGZWVkIGEgRmFtaWx5IFRoaXMgV2ludGVyIiwidGV4dCI6IjxwPllvdXIgZ2lmdCBwcm92aWRlcyB3YXJtIG1lYWxzIGZvciBmYW1pbGllcyBmYWNpbmcgaHVuZ2VyIHRoaXMgd2ludGVyLiBFdmVyeSAkMTAgZmVlZHMgYSBmYW1pbHkgZm9yIGEgZGF5LjwvcD4iLCJsb2dvSW1hZ2UiOm51bGwsIm1haW5JbWFnZSI6bnVsbCwibWFpblZpZGVvIjp7InVybCI6Imh0dHBzOi8vdmltZW8uY29tLzEyMjU3MzU3NjgiLCJwcm92aWRlciI6InZpbWVvIiwidmlkZW9JZCI6IjEyMjU3MzU3NjgiLCJ0aHVtYm5haWxVcmwiOiJodHRwczovL2kudmltZW9jZG4uY29tL3ZpZGVvLzIxOTk1MzA1NTQtNjZkNTQ1YjQzOTlhNjVjNDE1Y2I2MDBmNTg3NTEyY2M5NDI5NjQzYTdkNDI0ZmNlN2EzNzkxMDNiZjA4NTdiYy1kXzI5NXgxNjY/cmVnaW9uPXVzIiwidGl0bGUiOiJMdWNpYSBNZW5vLTIwMjYgTmF0aW9uYWwgTWVyaXQgU2Nob2xhciJ9LCJtYWluTWVkaWFQcm92aWRlciI6InZpZGVvIiwibGlua3MiOltdfSwicmF0ZU1hdGNoaW5nIjp7InNob3ciOmZhbHNlLCJyYXRlIjoyLCJzdGFydERhdGUiOm51bGwsImVuZERhdGVFbmFibGVkIjpmYWxzZSwiZW5kRGF0ZSI6bnVsbCwibWluQW1vdW50IjowLCJzcG9uc29yIjpudWxsLCJzcG9uc29yRW5hYmxlZCI6ZmFsc2UsInNwb25zb3JMb2dvIjpudWxsLCJ0b3RhbEFtb3VudExpbWl0RW5hYmxlZCI6ZmFsc2UsInRvdGFsQW1vdW50TGltaXQiOm51bGwsInJhaXNlZCI6bnVsbCwicmVtYWlucyI6bnVsbH0sImVuYWJsZUFJIjp0cnVlLCJzaG93UXVlc3Rpb25zIjpmYWxzZSwic2hvd1Vwc2VsbCI6ZmFsc2UsInNob3dQb3N0RG9uYXRpb25VcHNlbGwiOmZhbHNlLCJzaG93Q2FtcGFpZ25VcHNlbGwiOmZhbHNlLCJzaG93RG91YmxlIjpmYWxzZSwic2hvd0NvbW1lbnQiOmZhbHNlLCJzaG93RGVzaWduYXRpb24iOmZhbHNlLCJ0cmlidXRlIjp7InNob3ciOmZhbHNlLCJvcHRpb25hbCI6dHJ1ZSwic2hvd0VtYWlsIjp0cnVlLCJzaG93QWRkcmVzcyI6ZmFsc2UsInNob3dBbW91bnQiOnRydWUsImxhYmVsVHlwZSI6ImRlZGljYXRpb24iLCJjb2xsZWN0RnVsbERldGFpbHMiOmZhbHNlLCJkZWRpY2F0aW9uVHlwZXMiOiJib3RoIn0sInNob3dCZWhhbGZPZiI6ZmFsc2UsInNob3dQaG9uZSI6ZmFsc2UsInBob25lUmVxdWlyZWQiOmZhbHNlLCJzaG93UGhvbmVMZWdhbFRleHQiOmZhbHNlLCJwaG9uZUxlZ2FsVGV4dCI6IkJ5IHByb3ZpZGluZyB5b3VyIGNlbGwgcGhvbmUgbnVtYmVyLCB5b3UgYWdyZWUgdG8gcmVjZWl2ZSBwZXJpb2RpYyB0ZXh0IG1lc3NhZ2VzIGFuZCBwaG9uZSBjYWxscyBmcm9tIHRoaXMgb3JnYW5pemF0aW9uLiBNZXNzYWdlIGFuZCBkYXRhIHJhdGVzIG1heSBhcHBseS4iLCJzaG93QW5vbnltb3VzIjpmYWxzZSwic2hvd1Rlcm1zIjpmYWxzZSwidGVybXNDaGVja2VkIjpmYWxzZSwidGVybXNUZXh0IjoiSSBhZ3JlZSB0byB0aGUgPGEgaHJlZj1cImh0dHBzOi8vZXhhbXBsZS5vcmcvdGVybXNcIiB0YXJnZXQ9XCJfYmxhbmtcIj5UZXJtcyBvZiBTZXJ2aWNlPC9hPiIsInNob3dNYWlsaW5nIjpmYWxzZSwic2hvd01haWxpbmdGcm9tQW1vdW50IjowLCJtYWlsaW5nUmVxdWlyZWQiOmZhbHNlLCJtYWlsaW5nUmVxdWlyZWRGcm9tQW1vdW50IjowLCJnaWZ0QWlkIjp7InNob3ciOmZhbHNlLCJsZWdhbFRleHQiOiJCeSBjbGlja2luZyB0aGUgYnV0dG9uIGJlbG93LCBJIGNvbmZpcm0gdGhhdCBJIHdhbnQgdG8gR2lmdCBBaWQgbXkgZG9uYXRpb24uIEkgYW0gYSBVSyB0YXhwYXllciBhbmQgdW5kZXJzdGFuZCB0aGF0IGlmIEkgcGF5IGxlc3MgSW5jb21lIFRheCBhbmQvb3IgQ2FwaXRhbCBHYWlucyBUYXggaW4gdGhlIGN1cnJlbnQgdGF4IHllYXIgdGhhbiB0aGUgYW1vdW50IG9mIEdpZnQgQWlkIGNsYWltZWQgb24gYWxsIG15IGRvbmF0aW9ucywgaXQgaXMgbXkgcmVzcG9uc2liaWxpdHkgdG8gcGF5IGFueSBkaWZmZXJlbmNlLiJ9LCJkaXNjbGFpbWVyIjp7InNob3ciOmZhbHNlLCJsZWdhbFRleHQiOiIifSwiY29uc2VudCI6eyJ0eXBlIjoibm9uZSIsImdlbmVyYWwiOnsic2hvd0lmUmVxdWlyZWRCeUxhdyI6ZmFsc2UsImNoZWNrZWRCeURlZmF1bHQiOmZhbHNlfSwiY3VzdG9taXplZCI6eyJzaG93SWZSZXF1aXJlZEJ5TGF3IjpmYWxzZSwiY29sbGVjdGlvbk1ldGhvZCI6ImV4cGxpY2l0X29wdF9pbiIsImNoYW5uZWxzIjp7ImVtYWlsIjp7ImFzayI6ZmFsc2V9LCJwaG9uZUNhbGxzIjp7ImFzayI6ZmFsc2V9LCJzbXMiOnsiYXNrIjpmYWxzZX0sInBvc3RhbE1haWwiOnsiYXNrIjpmYWxzZX0sInNvY2lhbE1lZGlhIjp7ImFzayI6ZmFsc2V9fX19LCJjb25zZW50VGV4dCI6eyJnZW5lcmFsIjp7ImNoZWNrYm94VGV4dCI6IlN1YnNjcmliZSB0byByZWNlaXZlIHVwZGF0ZXMiLCJhZGRpdGlvbmFsSW5mb1RleHQiOiIifSwiY3VzdG9taXplZCI6eyJkZXNjcmlwdGlvbiI6IiJ9fSwiZGVmYXVsdEN1cnJlbmN5IjoiVVNEIiwiZ3Vlc3NDdXJyZW5jeSI6ZmFsc2UsImN1cnJlbmN5RW5hYmxlZCI6dHJ1ZSwiY3VycmVuY3lFbmFibGVkUmVjdXJyaW5ncyI6dHJ1ZSwidGhhbmtZb3VTY3JlZW4iOnsidHlwZSI6InRoYW5rWW91U2NyZWVuIiwicmVkaXJlY3QiOnsidXJsIjoiIiwiaW5jbHVkZVN1cHBvcnRlckRhdGEiOmZhbHNlfSwic2hhcmluZyI6eyJsaW5rIjoiIiwidGV4dCI6IkkganVzdCBkb25hdGVkIHRvIHRoaXMgaW1wb3J0YW50IGNhdXNlISBUb2dldGhlciwgd2UgY2FuIG1ha2UgYSBkaWZmZXJlbmNlLiBXaWxsIHlvdSBqb2luIG1lPyIsImNoYW5uZWxzIjp7InR3aXR0ZXIiOnRydWUsImZhY2Vib29rIjp0cnVlLCJ3aGF0c2FwcCI6dHJ1ZSwidGhyZWFkcyI6dHJ1ZSwibWVzc2VuZ2VyIjpmYWxzZSwibGlua2VkaW4iOnRydWUsImVtYWlsIjp0cnVlfX19LCJjdXN0b21lclRpdGxlIjp7InNob3ciOmZhbHNlLCJyZXF1aXJlZCI6ZmFsc2V9LCJjdXN0b21lclNhbHV0YXRpb24iOnsic2hvdyI6ZmFsc2UsInJlcXVpcmVkIjpmYWxzZX0sImxvY2FsaXphdGlvbiI6eyJkZWZhdWx0TG9jYWxlIjoiZW4tVVMiLCJzdXBwb3J0ZWRMYW5ndWFnZXMiOlsiZW4iXSwidXNlQ29tcGFueUludGVyZmFjZUxvY2FsZXMiOnRydWV9LCJkZWZhdWx0RG9uYXRpb25UeXBlIjoibW9uZXkiLCJkb25hdGlvblR5cGVzIjp7Im1vbmV5Ijp7ImVuYWJsZWQiOnRydWV9LCJjcnlwdG8iOnsiZW5hYmxlZCI6dHJ1ZX19LCJjYW1wYWlnblBhZ2UiOnsiYXNrIjp7InRpdGxlIjoiRmVlZCBhIEZhbWlseSBUaGlzIFdpbnRlciIsInRleHQiOiI8cD5Zb3VyIGdpZnQgcHJvdmlkZXMgd2FybSBtZWFscyBmb3IgZmFtaWxpZXMgZmFjaW5nIGh1bmdlciB0aGlzIHdpbnRlci48L3A+IiwibGlua3MiOltdLCJtYWluSW1hZ2UiOm51bGwsImxvZ29JbWFnZSI6bnVsbCwibWFpblZpZGVvIjpudWxsLCJtYWluTWVkaWFQcm92aWRlciI6ImltYWdlIn0sImRvbm9ySW1wYWN0Ijp7InNob3ciOnRydWUsImN1cnJlbmN5IjoiVVNEIiwiY3VycmVuY3lTaG93VHlwZSI6ImFjdHVhbCIsInNob3dEb25vckNvbW1lbnQiOmZhbHNlLCJzaG93RG9ub3JMb2NhdGlvbiI6ZmFsc2UsInNob3dEb25hdGlvbkFtb3VudCI6dHJ1ZSwic2hvd0RvbmF0aW9uRGF0ZSI6ZmFsc2UsImRvbm9yTmFtZVR5cGUiOiJmaXJzdE5hbWVMYXN0SW5pdGlhbHMifSwiYXBwZWFyYW5jZSI6eyJ0eXBlIjoicm91bmRlZCIsImNvbG9yIjoiMzg3MkRDIn0sImdvYWwiOnsiaGFzR29hbCI6ZmFsc2UsImVuZERhdGUiOm51bGwsImFtb3VudCI6MTAwMDAwMCwicmFpc2VkQW1vdW50IjpudWxsLCJyYWlzZWRBbW91bnRXaXRoUmF0ZU1hdGNoaW5nIjpudWxsLCJkb25vcnNDb3VudCI6bnVsbCwic2hvd1RvdGFsUmFpc2VkQW1vdW50IjpmYWxzZX0sInNoYXJpbmciOnsiaW5zdGFncmFtIjpmYWxzZSwidHdpdHRlciI6dHJ1ZSwiZmFjZWJvb2siOnRydWUsImxpbmtlZGluIjp0cnVlLCJlbWFpbCI6dHJ1ZSwiY29weUxpbmsiOnRydWV9LCJ0aGFua1lvdVNjcmVlbiI6eyJ0eXBlIjoidGhhbmtZb3VTY3JlZW4iLCJyZWRpcmVjdCI6eyJ1cmwiOiIiLCJpbmNsdWRlU3VwcG9ydGVyRGF0YSI6ZmFsc2V9LCJzaGFyaW5nIjp7ImxpbmsiOiIiLCJ0ZXh0IjoiSSBqdXN0IGRvbmF0ZWQgdG8gdGhpcyBpbXBvcnRhbnQgY2F1c2UhIFRvZ2V0aGVyLCB3ZSBjYW4gbWFrZSBhIGRpZmZlcmVuY2UuIFdpbGwgeW91IGpvaW4gbWU/IiwiY2hhbm5lbHMiOnsidHdpdHRlciI6dHJ1ZSwiZmFjZWJvb2siOnRydWUsImxpbmtlZGluIjp0cnVlLCJlbWFpbCI6dHJ1ZX19fSwibXVsdGlwbGVEZXNpZ25hdGlvbnMiOnsiZW5hYmxlZCI6ZmFsc2V9LCJzdGFydEZ1bmRyYWlzZXIiOnsiZW5hYmxlZCI6ZmFsc2UsInAycENhbXBhaWduS2V5IjpudWxsLCJhbGxvd0NyZWF0ZVNvbG9QYWdlIjp0cnVlLCJhbGxvd0NyZWF0ZVRlYW0iOnRydWUsImFsbG93Sm9pblRlYW0iOnRydWUsImZyZXF1ZW5jeSI6bnVsbCwiZGVzaWduYXRpb24iOm51bGwsImFsbG93RnVuZHJhaXNlclRvTW9kaWZ5RGVzaWduYXRpb24iOnRydWUsImFsbG93VG9Nb2RpZnlEZXNpZ25hdGlvbiI6ZmFsc2UsImRlZmF1bHRBbW91bnQiOm51bGwsImRlZmF1bHRBbW91bnRCZWhhdmlvciI6ImNoZWNrb3V0IiwiYWxsb3dUb01vZGlmeUFtb3VudCI6dHJ1ZX19LCJkb25vclJhdGluZyI6bnVsbCwiZGFmUGF5IjpudWxsfSwicmVjZW50RG9uYXRpb25zIjpudWxsLCJ0b3RhbFJlY2VudERvbmF0aW9ucyI6bnVsbCwiY3VzdG9tRmllbGRzIjpbXSwiY29kZSI6bnVsbCwiYWN0aXZlIjp0cnVlLCJleHBpcmVzQXQiOm51bGwsImNsYXNzaWZpY2F0aW9uIjp7ImVtb3Rpb25hbFR5cGUiOiJuZXV0cmFsIn0sImJlbmVmaXRzIjpudWxsfSwiY29tcGFueSI6eyJrZXkiOiJBTldMWVVFUSIsInBhcmVudEtleSI6bnVsbCwibmFtZSI6IkhlbHBpbmcgSGFuZCBVUyIsImNvdW50cnkiOiJVUyIsImxvZ29VdWlkIjpudWxsLCJsb2dvQWx0IjpudWxsLCJkZWZhdWx0Q3VycmVuY3kiOiJVU0QiLCJub25Qcm9maXQiOmZhbHNlLCJpc1BvbGl0aWNhbE9yZ2FuaXphdGlvblVTIjpmYWxzZSwib3JnVHlwZSI6bnVsbCwib3JnU3VidHlwZSI6bnVsbCwiZG9ub3JQb3J0YWwiOnsiY2FuQ2FuY2VsU3Vic2NyaXB0aW9uIjp0cnVlLCJ1cmxUeXBlIjoic2x1ZyJ9LCJmZWF0dXJlQ29uZmlnIjp7InRpdGxlIjpmYWxzZSwiZ2lmdEFpZCI6ZmFsc2UsImNyZWRpdERlYml0Q2FyZExhYmVsIjpmYWxzZSwiZm9yY2VSZXF1aXJlZE1haWxpbmdBZGRyZXNzRm9yTm9uUHJvZml0cyI6ZmFsc2UsImV4Y2x1ZGVQYWxlc3RpbmVGcm9tQ291bnRyaWVzTGlzdCI6ZmFsc2UsImVtYWlsQ29uc2VudCI6ZmFsc2UsImRvbm9yRmVlZGJhY2tGb3JtIjp0cnVlLCJ2aXNpdG9yRmVlZGJhY2tGb3JtIjp0cnVlLCJwdXJjaGFzZUV2ZW50SW5NZXRhQ0FQSSI6ZmFsc2V9LCJwYXJlbnRDb21wYW55Q29uZmlnIjpudWxsLCJhYmFuZG9uZWREb25hdGlvbnMiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0cmlwZUZlZSI6eyJwZXJjZW50IjoyOTAsImZpeGVkIjozMCwiY3VycmVuY3kiOiJVU0QifSwiYXBwbGljYXRpb25GZWVzIjp7Im1vbmV5IjoyMDAsImNyeXB0byI6NTAwfSwiY292ZXJGZWVzIjp7ImN1c3RvbSI6ZmFsc2UsImFtb3VudCI6MzAsInBlcmNlbnQiOjI5MH0sInBheW1lbnRPcHRpb25zIjp7ImNyZWRpdENhcmQiOnRydWUsInBheXBhbCI6dHJ1ZSwidmVubW8iOnRydWUsImFwcGxlUGF5Ijp0cnVlLCJnb29nbGVQYXkiOnRydWUsInVzQmFua0FjY291bnQiOnRydWUsImFjc3MiOnRydWUsImF1QmVjc0RlYml0Ijp0cnVlLCJ1a0JhY3MiOmZhbHNlLCJuekJlY3NEZWJpdCI6ZmFsc2UsInNlcGEiOnRydWUsImlkZWFsIjp0cnVlLCJlcHMiOmZhbHNlLCJ0d2ludCI6ZmFsc2UsIm1vYmlsZVBheSI6ZmFsc2UsIndlcm8iOmZhbHNlLCJyZXZvbHV0UGF5IjpmYWxzZSwiY3J5cHRvIjp0cnVlLCJsaW5rIjpmYWxzZSwiZGFmUGF5IjpmYWxzZSwiY2FzaEFwcFBheSI6ZmFsc2UsInBpeCI6ZmFsc2V9LCJwYXlwYWwiOnsic3Vic2NyaXB0aW9uc0VuYWJsZWQiOnRydWUsIm1lcmNoYW50SWQiOiJENzhFRlNLMlg1NTlDIn0sInBheXBhbEN1cnJlbmNpZXMiOlsiQlJMIiwiQ0FEIiwiQ1pLIiwiREtLIiwiR0JQIiwiSEtEIiwiSlBZIiwiTVhOIiwiTlpEIiwiUEhQIiwiUlVCIiwiU0VLIiwiVEhCIiwiVVNEIl0sInN0cmlwZUFjY291bnQiOiJhY2N0XzFJaURncEtMOFZuQjJSdFMiLCJzdHJpcGVDdXJyZW5jaWVzIjp7Imxpc3QiOlsiQUVEIiwiQUZOIiwiQUxMIiwiQU1EIiwiQU5HIiwiQU9BIiwiQVJTIiwiQVVEIiwiQVdHIiwiQVpOIiwiQkFNIiwiQkJEIiwiQkRUIiwiQklGIiwiQk1EIiwiQk5EIiwiQk9CIiwiQlJMIiwiQlNEIiwiQldQIiwiQllOIiwiQlpEIiwiQ0FEIiwiQ0RGIiwiQ0hGIiwiQ0xQIiwiQ05ZIiwiQ09QIiwiQ1JDIiwiQ1ZFIiwiQ1pLIiwiREpGIiwiREtLIiwiRE9QIiwiRFpEIiwiRUdQIiwiRVRCIiwiRVVSIiwiRkpEIiwiRktQIiwiR0JQIiwiR0VMIiwiR0lQIiwiR01EIiwiR05GIiwiR1RRIiwiR1lEIiwiSEtEIiwiSE5MIiwiSFRHIiwiSFVGIiwiSURSIiwiSUxTIiwiSU5SIiwiSVNLIiwiSk1EIiwiSlBZIiwiS0VTIiwiS0dTIiwiS0hSIiwiS01GIiwiS1JXIiwiS1lEIiwiS1pUIiwiTEFLIiwiTEJQIiwiTEtSIiwiTFJEIiwiTFNMIiwiTUFEIiwiTURMIiwiTUdBIiwiTUtEIiwiTU1LIiwiTU5UIiwiTU9QIiwiTVVSIiwiTVZSIiwiTVdLIiwiTVhOIiwiTVlSIiwiTVpOIiwiTkFEIiwiTkdOIiwiTklPIiwiTk9LIiwiTlBSIiwiTlpEIiwiUEFCIiwiUEVOIiwiUEdLIiwiUEhQIiwiUEtSIiwiUExOIiwiUFlHIiwiUUFSIiwiUk9OIiwiUlNEIiwiUlVCIiwiUldGIiwiU0FSIiwiU0JEIiwiU0NSIiwiU0VLIiwiU0dEIiwiU0hQIiwiU0xFIiwiU09TIiwiU1JEIiwiU1pMIiwiVEhCIiwiVEpTIiwiVE9QIiwiVFJZIiwiVFREIiwiVFdEIiwiVFpTIiwiVUFIIiwiVVNEIiwiVVlVIiwiVVpTIiwiVk5EIiwiVlVWIiwiV1NUIiwiWEFGIiwiWENEIiwiWENHIiwiWE9GIiwiWFBGIiwiWUVSIiwiWkFSIiwiWk1XIl0sImRlZmF1bHQiOiJVU0QifSwic3RyaXBlIjp7ImFjdGl2YXRlZCI6dHJ1ZSwidWtCYWNzRGlzcGxheU5hbWUiOiJTdHJpcGUiLCJ1c0JhbmtBY2NvdW50Ijp7InZlcmlmaWNhdGlvbiI6eyJpbnN0YW50Ijp0cnVlLCJtaWNyb2RlcG9zaXRzIjp7ImVuYWJsZWQiOnRydWUsInR5cGUiOiJtaWNyb2RlcG9zaXRzIn19fX0sImNoYXJpb3QiOnt9LCJyZWN1cnJpbmdQbGFucyI6eyJkYWlseSI6dHJ1ZSwid2Vla2x5Ijp0cnVlLCJiaXdlZWtseSI6dHJ1ZSwiZXZlcnk0d2Vla3MiOnRydWUsIm1vbnRobHkiOnRydWUsImJpbW9udGhseSI6dHJ1ZSwicXVhcnRlcmx5Ijp0cnVlLCJzZW1pYW5udWFsIjp0cnVlLCJhbm51YWwiOnRydWV9LCJ0cmFja1RvTWFya2V0aW5nUGl4ZWxzIjp7InRyYWNrVGVzdERhdGEiOmZhbHNlLCJnb29nbGVUYWdNYW5hZ2VyQ29udGFpbmVycyI6W119LCJ1c2VQYXJlbnRQYXltZW50QWNjb3VudHMiOmZhbHNlLCJhbGxvd0NlbnRzRm9yQ2hhcmdlcyI6ZmFsc2UsIm1heERvbmF0aW9uQW1vdW50IjpudWxsLCJsb2NhbGl6YXRpb24iOnsiZGVmYXVsdExvY2FsZSI6ImVuLVVTIiwiaW50ZXJmYWNlTG9jYWxlcyI6WyJhci0wMDEiLCJlbi1VUyIsImVzIl0sIm1hdGNoQnJvd3NlckxvY2FsZSI6ZmFsc2V9LCJjcnlwdG9Qcm92aWRlciI6ImdlbWluaSIsImJsb2NrZWRBdCI6bnVsbCwiZG9ub3JSYXRpbmciOnsiZGF0ZSI6IjIwMjYtMTEtMDZUMTc6NDE6MjEuODM5WiIsImNvbnRyb2wiOnt9LCJ0ZXN0MSI6e30sInRlc3QyIjp7fX0sImRvbmF0aW9uUmVzdHJpY3Rpb25zIjp7ImZlYXR1cmVFbmFibGVkIjpmYWxzZSwiZ2VvTW9kZSI6ImRpc2FibGVkIiwib3B0aW9ucyI6eyJsb2NhdGlvbiI6ZmFsc2UsInBob25lIjpmYWxzZSwiYWRkcmVzcyI6ZmFsc2UsImVtYWlsRG9tYWluIjpmYWxzZX0sInRlcnJpdG9yaWVzIjpbXX19LCJ1c2VyIjp7ImFkZHJlc3MiOnsicmVnaW9uIjoiU2hhbmRvbmciLCJjb3VudHJ5Q29kZSI6IkNOIiwiY2l0eSI6IkppbmluZyIsInRpbWV6b25lIjoiQXNpYS9TaGFuZ2hhaSIsImxuZyI6MTE2LjU4MywibGF0IjozNS40MDQzfX0sInVzZXJBZ2VudCI6eyJvcyI6Ik90aGVyIiwiYnJvd3NlciI6eyJuYW1lIjoiT3RoZXIifSwiZGV2aWNlIjp7Im1vZGVsIjoiT3RoZXIiLCJ0eXBlIjoiT3RoZXIifSwiaXNJT1MiOmZhbHNlLCJpc0FuZHJvaWQiOmZhbHNlLCJpc0luQXBwQnJvd3NlciI6ZmFsc2UsImlzTW9iaWxlT3JUYWJsZXQiOmZhbHNlfSwiY29uZmlnIjp7ImN1cnJlbmNpZXMiOnsiY291bnRyeUN1cnJlbmNpZXMiOlsiQ05ZIl0sImxhbmdDdXJyZW5jaWVzIjpbXX0sImNyeXB0b0N1cnJlbmNpZXMiOnsiR0FMQSI6IjAuMDAyOTQiLCJCVEMiOiI0NjAxOS40OCIsIkRPVCI6IjEuMjkzNiIsIkxUQyI6IjUyLjI3IiwiRlRNIjoiMC4wNDM4IiwiRE9HRSI6IjAuMDk0NyIsIkVUSCI6IjE0NDcuMzciLCJCQ0giOiI0NDMuNDMiLCJTSElCIjoiMC4wMDAwMDU5MzciLCJaRUMiOiIyMTIuODUiLCJVU0RUIjoiMS4wMDA0NSIsIkZJTCI6IjAuODI2NCIsIlNPTCI6IjYwLjI3NyIsIlhUWiI6IjAuMzU1NyIsIlVTREMiOiIxLjAwMTY1IiwiUEFYRyI6IjQ1MjQuNzIifX0sImZyb21Eb25vclBvcnRhbCI6ZmFsc2UsImdvb2dsZVRhZ01hbmFnZXJDb250YWluZXJzIjpbXSwiaXNMaWdodGhvdXNlIjpmYWxzZSwidmVyc2lvbiI6IjI2MTIwNy0xNTU1IiwiY2xpZW50SWQiOiIxNzk2NjU2MDU5MDI3NzU4NjI3MCIsInBlcmZvcm1hbmNlT3B0aW1pemF0aW9uRXhwZXJpbWVudFZhcmlhbnQiOm51bGx9</script>
+    <script nonce="u5fL5bTQPixcTd+HwskOLw==">
+      window.FUN_HOST = 'https://api.localtest.me';
+      window.FUN_STATIC = 'https://static.localtest.me';
+      window.FUN_STATIC_S3 = 'https://static.localtest.me';
+    </script>
+<script id="funDisableExperiments" nonce="u5fL5bTQPixcTd+HwskOLw==">
+      window.FUN_DISABLE_EXPERIMENTS = true;
+    </script>
+
+    <script src="https://static.localtest.me/campaignPages.798f0a1f939f14c7.js" nonce="u5fL5bTQPixcTd+HwskOLw==" async></script>
+    <script src="https://static.localtest.me/campaignPagesVendors.3f62e5f8b255666e.js" nonce="u5fL5bTQPixcTd+HwskOLw==" async></script>
+
+    
+    
+    <label
+      data-qa="dev-mode-switch-label"
+      style="
+        display: block;
+        padding: 3px 7px;
+        color: #fff;
+        background: black;
+        position: fixed;
+        z-index: 9999;
+        right: 0;
+        bottom: 100px;
+        rotate: 90deg;
+        transform-origin: 100% 0;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+      "
+    >
+      <input id="dev-mode-switch" type="checkbox" />
+      dev mode
+    </label>
+    <script nonce="u5fL5bTQPixcTd+HwskOLw==">
+      (function () {
+        var domain = window.location.hostname.split('.').slice(-2).join('.');
+        var cookie = 'developmentMode=on;path=/;domain=' + domain + ';max-age=';
+
+        var devModeSwitch = document.getElementById('dev-mode-switch');
+
+        devModeSwitch.checked = !!document.cookie.replace(/(?:(?:^|.*;\s*)developmentMode\s*\=\s*([^;]*).*$)|^.*$/, '$1');
+
+        devModeSwitch.onchange = function () {
+          document.cookie = cookie + (devModeSwitch.checked ? 10 * 365 * 24 * 60 * 60 : -1);
+          window.location.reload();
+        };
+      })();
+    </script>
+
+  <script>(function(){function render(){var root=document.getElementById("root");root.innerHTML='<div style="padding:40px;text-align:center;font-family:sans-serif">Loading…</div>';setTimeout(function(){var sk=document.getElementById("skeleton");if(sk){sk.style.display="none";}root.innerHTML='<main style="max-width:480px;margin:40px auto;font-family:sans-serif"><h1>Feed a Family This Winter</h1><p>Your gift provides warm meals for families facing hunger this winter.</p><h2>Monthly gift (selected)</h2><p>Amounts in USD: $15, $35, $75, $150. Default: $35. Minimum: $10.</p><ul><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=15&currency=USD&recurring=monthly&utm_content=fun_form">Give $15 monthly</a></li><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=35&currency=USD&recurring=monthly&utm_content=fun_form">Give $35 monthly</a></li><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=75&currency=USD&recurring=monthly&utm_content=fun_form">Give $75 monthly</a></li><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=150&currency=USD&recurring=monthly&utm_content=fun_form">Give $150 monthly</a></li></ul><h2>One-time gift</h2><p>Amounts in USD: $20, $40, $80, $160. Default: $40. Minimum: $10.</p><ul><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=20&currency=USD&recurring=once&utm_content=fun_form">Give $20 once</a></li><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=40&currency=USD&recurring=once&utm_content=fun_form">Give $40 once</a></li><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=80&currency=USD&recurring=once&utm_content=fun_form">Give $80 once</a></li><li><a href="https://anwlyueq.lvh.me/page/FUNVCBJFKTW?amount=160&currency=USD&recurring=once&utm_content=fun_form">Give $160 once</a></li></ul><h2>Payment methods</h2><ul><li>Credit Card</li><li>PayPal</li></ul></main>';},1500);}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",render);}else{render();}})();</script>
+  </body>
+</html>
